@@ -2,10 +2,10 @@ import Image from "next/image";
 import { getFeaturedProject } from "@/data/projects";
 import { CaseStudyLink, LiveSiteLink, RepositoryLink } from "./project-links";
 
+const zkra = getFeaturedProject("zkra-studio")!;
 const nusuk = getFeaturedProject("nusuk-community")!;
 const restaurant = getFeaturedProject("restaurant-canteen")!;
 const university = getFeaturedProject("global-university")!;
-const physics = getFeaturedProject("procedural-physics")!;
 
 function StackList({ stack }: { stack: readonly string[] }) {
   return (
@@ -43,35 +43,35 @@ export function ProjectsSection() {
           </p>
         </header>
 
-        {/* #1 Flagship Project: Nusuk Community */}
+        {/* #1 Flagship Project: ZKRA Studio */}
         <article className="mt-10 rounded-2xl border border-white/12 bg-[#1e293b]/90 p-6 shadow-xl sm:mt-12 sm:p-8 lg:mt-14 lg:p-10">
           <div className="grid items-center gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12">
             <div className="max-w-xl">
               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-300">
                 <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                {nusuk.category}
+                {zkra.category}
               </div>
               <h3 className="mt-4 text-balance text-3xl font-black leading-[1.08] text-white sm:text-4xl lg:text-5xl">
-                {nusuk.name}
+                {zkra.name}
               </h3>
               <p className="mt-4 text-pretty text-base leading-7 text-[#cbd5e1] sm:text-lg sm:leading-8">
-                {nusuk.summary}
+                {zkra.summary}
               </p>
               <div className="mt-5">
-                <StackList stack={nusuk.stack} />
+                <StackList stack={zkra.stack} />
               </div>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                {nusuk.liveUrl ? (
+                {zkra.liveUrl ? (
                   <LiveSiteLink
-                    href={nusuk.liveUrl}
-                    projectName={nusuk.name}
+                    href={zkra.liveUrl}
+                    projectName={zkra.name}
                   />
                 ) : null}
-                <CaseStudyLink slug={nusuk.slug} />
-                {nusuk.repositoryUrl ? (
+                <CaseStudyLink slug={zkra.slug} />
+                {zkra.repositoryUrl ? (
                   <RepositoryLink
-                    href={nusuk.repositoryUrl}
-                    projectName={nusuk.name}
+                    href={zkra.repositoryUrl}
+                    projectName={zkra.name}
                   />
                 ) : null}
               </div>
@@ -80,16 +80,16 @@ export function ProjectsSection() {
             <figure>
               <div className="relative aspect-video overflow-hidden rounded-xl border border-white/15 bg-[#0f172a] shadow-lg">
                 <Image
-                  alt={nusuk.screenshots[0].alt}
+                  alt={zkra.screenshots[0].alt}
                   className="object-cover object-top"
                   fill
                   priority
                   sizes="(max-width: 1024px) 92vw, 52vw"
-                  src={nusuk.screenshots[0].src}
+                  src={zkra.screenshots[0].src}
                 />
               </div>
               <figcaption className="mt-3 text-sm leading-5 text-[#94a3b8]">
-                {nusuk.screenshots[0].caption}
+                {zkra.screenshots[0].caption}
               </figcaption>
             </figure>
           </div>
@@ -190,24 +190,30 @@ export function ProjectsSection() {
 
           <article className="grid items-center gap-7 border-t border-white/15 pt-12 md:grid-cols-[0.95fr_1.05fr] md:gap-10 md:pt-16 lg:gap-14">
             <div className="max-w-xl md:py-4">
-              <p className="text-sm font-bold uppercase tracking-wider text-[#fbbf24]">
-                {physics.category}
+              <p className="text-sm font-bold uppercase tracking-wider text-emerald-300">
+                {nusuk.category}
               </p>
               <h3 className="mt-3 text-balance text-3xl font-black leading-tight text-white sm:text-4xl">
-                {physics.name}
+                {nusuk.name}
               </h3>
               <p className="mt-4 text-pretty leading-7 text-[#cbd5e1]">
-                {physics.summary}
+                {nusuk.summary}
               </p>
               <div className="mt-5">
-                <StackList stack={physics.stack} />
+                <StackList stack={nusuk.stack} />
               </div>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <CaseStudyLink slug={physics.slug} />
-                {physics.repositoryUrl ? (
+                {nusuk.liveUrl ? (
+                  <LiveSiteLink
+                    href={nusuk.liveUrl}
+                    projectName={nusuk.name}
+                  />
+                ) : null}
+                <CaseStudyLink slug={nusuk.slug} />
+                {nusuk.repositoryUrl ? (
                   <RepositoryLink
-                    href={physics.repositoryUrl}
-                    projectName={physics.name}
+                    href={nusuk.repositoryUrl}
+                    projectName={nusuk.name}
                   />
                 ) : null}
               </div>
@@ -215,15 +221,15 @@ export function ProjectsSection() {
             <figure className="md:order-last">
               <div className="relative aspect-video overflow-hidden rounded-xl border border-white/15 bg-[#0f172a]">
                 <Image
-                  alt={physics.screenshots[1].alt}
-                  className="object-contain"
+                  alt={nusuk.screenshots[0].alt}
+                  className="object-cover object-top"
                   fill
                   sizes="(max-width: 768px) 90vw, 55vw"
-                  src={physics.screenshots[1].src}
+                  src={nusuk.screenshots[0].src}
                 />
               </div>
               <figcaption className="mt-2 text-sm text-[#94a3b8]">
-                {physics.screenshots[1].caption}
+                {nusuk.screenshots[0].caption}
               </figcaption>
             </figure>
           </article>

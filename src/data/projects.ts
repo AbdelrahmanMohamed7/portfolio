@@ -19,10 +19,38 @@ export type Project = {
 
 export const projects: readonly Project[] = [
   {
+    slug: "zkra-studio",
+    name: "ZKRA Studio",
+    summary:
+      "Live bilingual (Arabic/English) full-stack e-commerce storefront and bespoke custom-furniture builder (ZKRA Lab). Built with React.js, Vite, and Tailwind CSS alongside a containerized C# ASP.NET Core (.NET 10) RESTful Web API, Entity Framework Core, and Azure SQL on Microsoft Azure—featuring server-side checkout pricing, atomic transactional stock deduction, JWT role-based auth, verified-buyer reviews, and Brevo transactional emails.",
+    stack: [
+      "C#",
+      "ASP.NET Core (.NET 10)",
+      "Entity Framework Core",
+      "Azure SQL",
+      "React.js",
+      "Vite",
+      "Docker",
+      "Microsoft Azure",
+    ],
+    liveUrl: "https://zkrastudio.com",
+    category: "Flagship Full-Stack Platform (Live Production)",
+    featured: true,
+    screenshotLayout: "wide",
+    screenshots: [
+      {
+        src: "/projects/zkra-studio/home.png",
+        alt: "ZKRA Studio live e-commerce storefront and custom furniture studio interface",
+        caption:
+          "Live bilingual e-commerce platform (zkrastudio.com) powered by ASP.NET Core (.NET 10), Azure SQL, and React.js",
+      },
+    ],
+  },
+  {
     slug: "nusuk-community",
     name: "Nusuk Community Platform",
     summary:
-      "Live bilingual (Arabic/English) full-stack community platform for sharing and discovering verified Nusuk Challenge invitation codes. Built with a React.js and Vite frontend on Vercel and a containerized C# ASP.NET Core RESTful Web API (.NET) + Entity Framework Core + Microsoft SQL Server backend on Microsoft Azure.",
+      "Live bilingual (Arabic/English) full-stack community platform for sharing and discovering verified Nusuk Challenge invitation codes. Built with a React.js and Vite frontend and a containerized C# ASP.NET Core RESTful Web API (.NET) + Entity Framework Core + Microsoft SQL Server backend on Microsoft Azure.",
     stack: [
       "C#",
       "ASP.NET Core Web API (.NET)",
@@ -34,7 +62,7 @@ export const projects: readonly Project[] = [
       "Microsoft Azure",
     ],
     liveUrl: "https://nusukcodes.site",
-    category: "Flagship Full-Stack Platform (Live Production)",
+    category: "Full-Stack Web Platform (Live Production)",
     featured: true,
     screenshotLayout: "wide",
     screenshots: [
@@ -127,36 +155,6 @@ export const projects: readonly Project[] = [
         src: "/projects/global-university/admin-report.png",
         alt: "Global University Ranking Engine admin top university report output",
         caption: "Admin top university report output",
-      },
-    ],
-  },
-  {
-    slug: "procedural-physics",
-    name: "Procedural 2D Console Physics Engine",
-    summary:
-      "C-based real-time console physics simulation featuring a configurable game loop, collision detection, score tracking, ASCII playfield rendering, and procedural motion behavior.",
-    stack: [
-      "C",
-      "Console UI",
-      "2D Physics Simulation",
-      "Real-Time Game Loop",
-      "Procedural Programming",
-    ],
-    repositoryUrl:
-      "https://github.com/AbdelrahmanMohamed7/Procedural-2D-Physics-Engine",
-    category: "Systems & Simulation",
-    featured: true,
-    screenshotLayout: "wide",
-    screenshots: [
-      {
-        src: "/projects/procedural-physics/menu.png",
-        alt: "Procedural 2D Console Physics Engine menu screen",
-        caption: "Console menu screen",
-      },
-      {
-        src: "/projects/procedural-physics/gameplay.png",
-        alt: "Procedural 2D Console Physics Engine ASCII gameplay screen",
-        caption: "ASCII gameplay screen",
       },
     ],
   },
