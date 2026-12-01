@@ -15,6 +15,7 @@ export type Project = {
   screenshots: readonly ProjectScreenshot[];
   featured: boolean;
   screenshotLayout: "phone" | "wide";
+  highlights?: readonly string[];
 };
 
 export const projects: readonly Project[] = [
@@ -37,6 +38,12 @@ export const projects: readonly Project[] = [
     category: "Flagship Full-Stack Platform (Live Production)",
     featured: true,
     screenshotLayout: "wide",
+    highlights: [
+      "Protected 5-DTU Azure SQL Basic throughput by serving catalog & promo payloads from IMemoryCache with instant cache invalidation on admin edits.",
+      "Prevented concurrent 1-stock overselling using atomic SQL ExecuteUpdateAsync inside an EF Core execution-strategy transaction (0 overselling verified under simultaneous checkout load).",
+      "Configured UseForwardedHeaders behind Azure Container Apps' reverse proxy so IP rate limiting (120 req/min global, 12 req/min auth/orders) tracks real visitor IPs instead of shared proxy IPs.",
+      "Enforced server-side checkout pricing, JWT row-level ownership (Co-Founder & Customer roles), SQL Server indexing across 31+ active SKUs, and 85% RAM/DTU Azure Monitor alerts.",
+    ],
     screenshots: [
       {
         src: "/projects/zkra-studio/home.png",
@@ -65,6 +72,12 @@ export const projects: readonly Project[] = [
     category: "Full-Stack Web Platform (Live Production)",
     featured: true,
     screenshotLayout: "wide",
+    highlights: [
+      "Protected 5-DTU Azure SQL Basic throughput by serving catalog & promo payloads from IMemoryCache with instant cache invalidation on admin edits.",
+      "Prevented concurrent 1-stock overselling using atomic SQL ExecuteUpdateAsync inside an EF Core execution-strategy transaction (0 overselling verified under simultaneous checkout load).",
+      "Configured UseForwardedHeaders behind Azure Container Apps' reverse proxy so IP rate limiting (120 req/min global, 12 req/min auth/orders) tracks real visitor IPs instead of shared proxy IPs.",
+      "Enforced server-side checkout pricing, JWT row-level ownership (Co-Founder & Customer roles), SQL Server indexing across 31+ active SKUs, and 85% RAM/DTU Azure Monitor alerts.",
+    ],
     screenshots: [
       {
         src: "/projects/nusuk-community/home.png",
@@ -125,6 +138,12 @@ export const projects: readonly Project[] = [
     category: "Algorithms & Data Structures",
     featured: true,
     screenshotLayout: "wide",
+    highlights: [
+      "Protected 5-DTU Azure SQL Basic throughput by serving catalog & promo payloads from IMemoryCache with instant cache invalidation on admin edits.",
+      "Prevented concurrent 1-stock overselling using atomic SQL ExecuteUpdateAsync inside an EF Core execution-strategy transaction (0 overselling verified under simultaneous checkout load).",
+      "Configured UseForwardedHeaders behind Azure Container Apps' reverse proxy so IP rate limiting (120 req/min global, 12 req/min auth/orders) tracks real visitor IPs instead of shared proxy IPs.",
+      "Enforced server-side checkout pricing, JWT row-level ownership (Co-Founder & Customer roles), SQL Server indexing across 31+ active SKUs, and 85% RAM/DTU Azure Monitor alerts.",
+    ],
     screenshots: [
       {
         src: "/projects/global-university/user-options.png",

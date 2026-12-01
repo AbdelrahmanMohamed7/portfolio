@@ -93,6 +93,27 @@ export function CaseStudyPage({
           </div>
         </section>
 
+        {project.highlights && project.highlights.length > 0 ? (
+          <section
+            aria-labelledby="architecture-heading"
+            className="border-b border-white/12 bg-[#182238] text-white"
+          >
+            <div className="mx-auto grid max-w-6xl gap-5 px-5 py-8 sm:grid-cols-[0.35fr_1fr] sm:items-start sm:py-10">
+              <h2 className="text-xl font-bold" id="architecture-heading">
+                Architecture &amp; Decisions
+              </h2>
+              <ul className="space-y-3 text-base leading-7 text-[#cbd5e1]">
+                {project.highlights.map((item) => (
+                  <li className="flex items-start gap-3" key={item}>
+                    <span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-[#14b8a6]" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
+
         <section
           aria-labelledby="evidence-heading"
           className="mx-auto max-w-6xl px-5 py-14 sm:py-20 lg:py-24"
