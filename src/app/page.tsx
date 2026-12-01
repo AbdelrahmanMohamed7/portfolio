@@ -209,11 +209,11 @@ export default function Home() {
               </a>
               <a
                 className="focus-ring inline-flex min-h-11 items-center py-2 text-[#5eead4] underline decoration-[#5eead4]/40 underline-offset-4 hover:decoration-[#5eead4]"
-                href="https://nusukcodes.site"
+                href="https://zkrastudio.com"
                 rel="noreferrer"
                 target="_blank"
               >
-                Nusuk Live<span className="sr-only"> (opens in a new tab)</span>
+                ZKRA Studio<span className="sr-only"> (opens in a new tab)</span>
               </a>
             </div>
           </aside>

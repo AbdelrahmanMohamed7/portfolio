@@ -95,7 +95,56 @@ export function ProjectsSection() {
           </div>
         </article>
 
-        {/* #2 Project: Restaurant Canteen App */}
+        {/* #2 Project: Nusuk Community Platform */}
+        <article className="mt-12 border-t border-white/15 pt-12 sm:mt-16 sm:pt-16">
+          <div className="grid items-center gap-7 md:grid-cols-[0.95fr_1.05fr] md:gap-10 lg:gap-14">
+            <div className="max-w-xl md:py-4">
+              <p className="text-sm font-bold uppercase tracking-wider text-emerald-300">
+                {nusuk.category}
+              </p>
+              <h3 className="mt-3 text-balance text-3xl font-black leading-tight text-white sm:text-4xl">
+                {nusuk.name}
+              </h3>
+              <p className="mt-4 text-pretty leading-7 text-[#cbd5e1]">
+                {nusuk.summary}
+              </p>
+              <div className="mt-5">
+                <StackList stack={nusuk.stack} />
+              </div>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                {nusuk.liveUrl ? (
+                  <LiveSiteLink
+                    href={nusuk.liveUrl}
+                    projectName={nusuk.name}
+                  />
+                ) : null}
+                <CaseStudyLink slug={nusuk.slug} />
+                {nusuk.repositoryUrl ? (
+                  <RepositoryLink
+                    href={nusuk.repositoryUrl}
+                    projectName={nusuk.name}
+                  />
+                ) : null}
+              </div>
+            </div>
+            <figure className="md:order-last">
+              <div className="relative aspect-video overflow-hidden rounded-xl border border-white/15 bg-[#0f172a]">
+                <Image
+                  alt={nusuk.screenshots[0].alt}
+                  className="object-cover object-top"
+                  fill
+                  sizes="(max-width: 768px) 90vw, 55vw"
+                  src={nusuk.screenshots[0].src}
+                />
+              </div>
+              <figcaption className="mt-2 text-sm text-[#94a3b8]">
+                {nusuk.screenshots[0].caption}
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        {/* #3 Project: Restaurant Canteen App */}
         <article className="mt-12 border-t border-white/15 pt-12 sm:mt-16 sm:pt-16">
           <div className="grid items-center gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:gap-12">
             <div className="max-w-xl">
@@ -146,7 +195,7 @@ export function ProjectsSection() {
           </div>
         </article>
 
-        {/* #3 & #4 Projects: Global University Ranking Engine & Procedural 2D Physics Engine */}
+        {/* #4 Project: Global University Ranking Engine */}
         <div className="mt-12 space-y-12 border-t border-white/15 pt-12 sm:mt-16 sm:space-y-16 sm:pt-16">
           <article className="grid items-center gap-7 md:grid-cols-[1.05fr_0.95fr] md:gap-10 lg:gap-14">
             <figure>
@@ -186,52 +235,6 @@ export function ProjectsSection() {
                 ) : null}
               </div>
             </div>
-          </article>
-
-          <article className="grid items-center gap-7 border-t border-white/15 pt-12 md:grid-cols-[0.95fr_1.05fr] md:gap-10 md:pt-16 lg:gap-14">
-            <div className="max-w-xl md:py-4">
-              <p className="text-sm font-bold uppercase tracking-wider text-emerald-300">
-                {nusuk.category}
-              </p>
-              <h3 className="mt-3 text-balance text-3xl font-black leading-tight text-white sm:text-4xl">
-                {nusuk.name}
-              </h3>
-              <p className="mt-4 text-pretty leading-7 text-[#cbd5e1]">
-                {nusuk.summary}
-              </p>
-              <div className="mt-5">
-                <StackList stack={nusuk.stack} />
-              </div>
-              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                {nusuk.liveUrl ? (
-                  <LiveSiteLink
-                    href={nusuk.liveUrl}
-                    projectName={nusuk.name}
-                  />
-                ) : null}
-                <CaseStudyLink slug={nusuk.slug} />
-                {nusuk.repositoryUrl ? (
-                  <RepositoryLink
-                    href={nusuk.repositoryUrl}
-                    projectName={nusuk.name}
-                  />
-                ) : null}
-              </div>
-            </div>
-            <figure className="md:order-last">
-              <div className="relative aspect-video overflow-hidden rounded-xl border border-white/15 bg-[#0f172a]">
-                <Image
-                  alt={nusuk.screenshots[0].alt}
-                  className="object-cover object-top"
-                  fill
-                  sizes="(max-width: 768px) 90vw, 55vw"
-                  src={nusuk.screenshots[0].src}
-                />
-              </div>
-              <figcaption className="mt-2 text-sm text-[#94a3b8]">
-                {nusuk.screenshots[0].caption}
-              </figcaption>
-            </figure>
           </article>
         </div>
       </div>
